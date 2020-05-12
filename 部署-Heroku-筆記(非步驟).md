@@ -98,7 +98,7 @@ $ heroku pg:info
 
 <br>
 
-`makemigrations` 需在本地執行後在提交到 Heroku, 再進行 `migrate`
+`makemigrations` 需在本地執行後再提交到 Heroku, 然後進行 `migrate`
 
 ```
 $ heroku run python 專案名稱/manage.py migrate
